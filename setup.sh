@@ -1,5 +1,5 @@
 #!/bin/bash
-# 呆呆鸟小龙虾配置脚本 - 自用 newapi 站点 API 配置
+# 呆呆鸟小龙虾配置脚本
 # 支持自定义 URL、API Key 和模型
 
 CONFIG_DIR="$HOME/.daidaibird"
@@ -20,7 +20,6 @@ print_banner() {
     echo -e "${CYAN}"
     echo "╔══════════════════════════════════════════════╗"
     echo "║       呆呆鸟小龙虾配置脚本 v1.0              ║"
-    echo "║       自用 newapi 站点 API 配置              ║"
     echo "╚══════════════════════════════════════════════╝"
     echo -e "${NC}"
 }
